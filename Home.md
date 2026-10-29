@@ -119,8 +119,9 @@ To earn the certificate, you must:
 
 You can download your charter and peer feedback to keep after the course.
 
+<!-- 
 ## 10. Course files
-
+HIDDEN!
 | File | Contents |
 |---|---|
 | `00_Course_Guide.md` | This guide |
@@ -129,8 +130,9 @@ You can download your charter and peer feedback to keep after the course.
 | `Module_3_Working_with_AI.md` | Ways of working with AI; writing a clear brief; delegating to agents; testing AI on your own work; protecting your skills |
 | `Module_4_AI_and_Society.md` | Work and jobs; bias and fairness; the information ecosystem; energy and materials; governing AI |
 | `Module_5_AI_in_Personal_Life_and_Capstone.md` | Privacy; sycophancy; AI companions and wellbeing; learning with AI; reading the future; capstone |
+-->
 
-## 11. Core glossary
+## 10. Core glossary
 
 | Term | Plain-language definition | Module |
 |---|---|---|
