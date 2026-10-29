@@ -1,6 +1,6 @@
 # AI Fundamentals: Using AI with Judgment
 
-**A self-paced online course for university and college students**
+**A self-paced online course**
 Five modules · about 4 hours each · about 20 hours in total · content accurate as of October 2026
 
 ---
@@ -9,7 +9,7 @@ Five modules · about 4 hours each · about 20 hours in total · content accurat
 
 Artificial intelligence (AI) tools now help people write, study, search, code, plan and make decisions. They can also be confidently wrong, quietly biased and easy to over-rely on. This course teaches you how modern AI works and, more importantly, how to decide **when, how much and on what terms to trust it** in your studies, your future work and your daily life.
 
-- **Who it is for:** first-year students in any major. No programming or advanced mathematics is required.
+- **Who it is for:** students in any major or anyone wanting to learn about AI. No programming or advanced mathematics is required.
 - **Format:** fully online and self-paced. Work through the modules in order; each one unlocks the next.
 - **Tools:** any mainstream AI assistant works, including free versions. If your institution provides an approved AI tool, use that one for coursework.
 - **Time:** each module is designed to take no more than 4 hours, including reading, exercises, quizzes and activities.
