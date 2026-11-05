@@ -231,4 +231,4 @@ Attending live sessions is encouraged but not required. You may download your ch
 
 ---
 
-Created: 11/01/2026 (C. Lizárraga)
+Created: 11/04/2026 (C. Lizárraga)
