@@ -865,3 +865,5 @@ Reading these together using the evidence tiers: they point in the same directio
 - Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 
 ---
+
+Created: 11/04/2026 (C. Lizárraga) 
