@@ -89,3 +89,7 @@ Pick **one** path. None is required.
 | Preemption | When a higher level of government's law overrides a lower level's |
 | NIST AI RMF | Voluntary U.S. framework: Govern, Map, Measure, Manage |
 | SEATS check | Source, Evidence, Alternatives, Test, Stakes |
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
