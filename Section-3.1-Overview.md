@@ -1,3 +1,8 @@
+# Module 3: Working with AI
+
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/Working_with_AI_Study_Blueprint.png" width=1000>
+---
+
 ## Section 1 — Overview
 
 ### Introduction
