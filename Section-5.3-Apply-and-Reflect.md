@@ -122,3 +122,5 @@ Your charter is a **600–800-word** plan for how you will use AI in your work, 
 **Congratulations on completing AI Fundamentals: Using AI with Judgment.** Your Certificate of Completion is issued once all requirements for Modules 1–5 are complete. You are invited to share what you learned at the cohort's wrap-up session.
 
 ---
+
+Created: 11/04/2026 (C. Lizárraga) 
