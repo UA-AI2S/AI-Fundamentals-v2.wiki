@@ -83,3 +83,7 @@ Pick **one** path. None is required.
 | Multimodal / reasoning model / agent | Works with several data types / spends extra computation on steps / plans and acts using tools |
 | Jagged frontier | The uneven boundary between tasks AI does well and tasks it does poorly |
 | SEATS check | Source, Evidence, Alternatives, Test, Stakes |
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
