@@ -1,10 +1,6 @@
 # Module 4 — AI and Society
 
-> **Guiding question:** Who benefits, who bears the costs, and how do we know?
-> **Time:** about 8 hours (480 minutes) · **Bloom's focus:** Analyze → Evaluate
-> **File:** Part 1 of 2 — Section 1 (Overview) and Section 2, Chapters 4.1–4.3. Part 2 (`Module_4_AI_and_Society_Part_2.md`) contains Chapters 4.4–4.5 and Sections 3 and 4.
-> **Part of:** *AI Fundamentals: Using AI with Judgment* (see the Course Guide)
-> **Currency note:** This module contains the most time-sensitive material in the course (labor-market data, laws, energy estimates). Facts are stated as of late October 2026; check the dates before relying on any figure.
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/AI_in_Society_Revision_Guide.png" width=1000>
 
 ---
 
