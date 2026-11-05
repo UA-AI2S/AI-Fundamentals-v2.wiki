@@ -217,3 +217,6 @@ Pick **one** path. None is required.
 | Cognitive offloading | Using external aids to reduce the mental demands of a task |
 | SEATS check | Source, Evidence, Alternatives, Test, Stakes |
 
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
