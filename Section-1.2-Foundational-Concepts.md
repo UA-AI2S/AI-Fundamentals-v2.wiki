@@ -495,13 +495,6 @@ Verification remains your responsibility.
 - Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? *Proceedings of FAccT 2021.* https://doi.org/10.1145/3442188.3445922
 
 
-*Continued in Part 2: Chapters 1.4 and 1.5, Section 3 (Apply and Reflect) and Section 4 (Suggested Reading Guide).*
-
-# Module 1 — How Modern AI Works (Part 2 of 2)
-
-> **File:** Part 2 of 2 — Section 2, Chapters 1.4–1.5, Section 3 (Apply and Reflect) and Section 4 (Suggested Reading Guide). Part 1 (`Module_1_How_Modern_AI_Works.md`) contains Section 1 and Chapters 1.1–1.3.
-> **Time:** about 8 hours (480 minutes) for the whole module · **Guiding question:** What kind of thing is this?
-
 ---
 
 ### Chapter 1.4 — Beyond Chat: Seeing, Reasoning, Acting
