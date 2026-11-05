@@ -89,3 +89,7 @@ Pick **one** path. None is required.
 | SEATS check | Source, Evidence, Alternatives, Test, Stakes |
 
 **You have reached the end of the course.** Keep your charter, your eval set and your journal. They are the most durable things you will take from it, and they will be most useful when you revisit them.
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
