@@ -54,3 +54,5 @@ By the end of this module, you will be able to:
 3. Rate yourself from 1 (never) to 5 (always) on each SEATS step: before trusting an AI answer, how often do you check its **S**ource, its **E**vidence, possible **A**lternatives, whether you can **T**est it, and the **S**takes if it is wrong? You will re-rate yourself in Entry 10.
 
 ---
+
+Created: 11/04/2026 (C. Lizárraga) 
