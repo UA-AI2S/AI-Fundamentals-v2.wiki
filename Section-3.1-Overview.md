@@ -54,3 +54,8 @@ By the end of this module, you will be able to:
 3. What is one thing you do today that you would not want to lose the ability to do without AI?
 
 *Keep this entry. You will compare it with Entry 6 at the end of this module.*
+
+***
+
+
+Created: 11/04/2026 (C. Lizárraga) 
