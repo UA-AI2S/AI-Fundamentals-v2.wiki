@@ -1,5 +1,9 @@
 # AI Fundamentals: Using AI with Judgment
 
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/AI_Fundamentals_Curriculum_Guide.png" width=1000>
+
+---
+
 **A self-paced online course for professionals and higher education students**
 Five modules · about 8 hours each · about 40 hours in total · content accurate as of October 2026
 
