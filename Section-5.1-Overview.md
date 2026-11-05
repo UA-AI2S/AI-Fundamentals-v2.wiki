@@ -1,6 +1,6 @@
 # Module 5 — AI in Personal Life, and Capstone
 
-
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/Module_5_AI_Study_Notes.png" width=1000>
 ---
 
 ## Section 1 — Overview
