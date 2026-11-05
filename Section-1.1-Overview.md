@@ -1,8 +1,10 @@
-## Section 1 — Overview
+# Module 1: How Modern AI Works
 
 <p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/How_Modern_AI_Works_Guide.png" width=1000>
 
 ---
+## Section 1 — Overview
+
 ### Introduction
 
 You have probably asked an AI assistant a question and received a fast, confident, well-written answer. How was that answer produced? Was it looked up, worked out, or made up? Professionals who rely on AI at work and students who use it for study face the same practical problem: the tool is useful, but its fluency hides how it works and where it fails.
