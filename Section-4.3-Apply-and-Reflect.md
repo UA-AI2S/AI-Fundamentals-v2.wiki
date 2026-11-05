@@ -130,3 +130,5 @@ Add to your Module 3 charter a short section on responsibilities beyond your own
 | Field Journal | Submit Entries 7 and 8 |
 
 ---
+
+Created: 11/04/2026 (C. Lizárraga) 
