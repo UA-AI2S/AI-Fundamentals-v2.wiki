@@ -1,6 +1,6 @@
 # Module 2 — AI in Science and Discovery
 
-
+<p><img src="https://github.com/UA-AI2S/AI-Fundamentals-v2/blob/main/images/AI_Study_and_Verification_Guide.png" width=1000>
 ---
 
 ## Section 1 — Overview
