@@ -827,3 +827,7 @@ These warning signs map directly onto the **Evidence**, **Alternatives** and **T
 
 - Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in machine-learning-based science. *Patterns, 4*(9), 100804. https://doi.org/10.1016/j.patter.2023.100804
 - Ioannidis, J. P. A. (2005). Why most published research findings are false. *PLoS Medicine, 2*(8), e124. https://doi.org/10.1371/journal.pmed.0020124
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
