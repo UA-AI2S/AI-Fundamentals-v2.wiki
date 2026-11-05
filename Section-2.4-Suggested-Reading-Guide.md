@@ -85,3 +85,7 @@ Pick **one** path. None is required.
 | Benchmark contamination | Test questions appearing in a model's training data |
 | Base rate | How common a condition or outcome is in the population |
 | SEATS check | Source, Evidence, Alternatives, Test, Stakes |
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
