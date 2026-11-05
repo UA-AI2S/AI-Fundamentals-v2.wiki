@@ -805,3 +805,8 @@ Can an AI that drafts a polished report in seconds fail to count the letters in 
 - Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences.*
 
 *Also cited:* Mollick, E. (2023). Centaurs and cyborgs on the jagged frontier. *One Useful Thing* (essay), https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged
+
+
+***
+
+Created: 11/04/2026 (C. Lizárraga) 
