@@ -168,8 +168,8 @@ The course uses frequent, low-stakes assessment to build skill and give you feed
 |---|---|---|---|
 | **Chapter quizzes** | 25 (five per module) | At least 80% (4 of 5); retakes allowed. Every answer choice has an explanation | Check understanding and learn from errors |
 | **Module activities** | 1–2 per module | Complete the template and meet the completion criteria | Apply concepts to real tasks, for example auditing an AI-science claim, a delegation drill, a provenance lab or a privacy audit |
-| **AI Field Journal** | 10 entries | Submitted on time for each module; 150–250 words | Build reflective habits; compare your thinking at the start and end |
-| **Personal Eval Set** | 3 runs (Modules 3, 4, 5) | Complete scoring and interpretation each time | Test AI tools on your own work and notice change over time |
+| **AI Field Journal** | 10 entries | Two per module, submitted before the next module opens; 150–250 words | Build reflective habits; compare your thinking at the start and end |
+| **Personal Eval Set** | 3 runs (Modules 3, 4, 5) of six or more real tasks | Complete scoring and interpretation each time | Test AI tools on your own work and notice change over time |
 | **Capstone: Personal AI Use Charter** | 1 | At least **17 of 24** on a six-criterion rubric; one revision allowed if below | Show that you can integrate evidence into a personal plan |
 | **Peer review** | 2 reviews plus a calibration exercise | Each review includes scores and three comments (a strength, a suggestion and a question) | Learn from other people's reasoning and practice constructive feedback |
 
@@ -185,7 +185,8 @@ Participants who complete all requirements receive a **Certificate of Completion
 2. Submit each module's activity or activities.
 3. Submit all ten Field Journal entries.
 4. Complete your Personal Eval Set runs in Modules 3, 4 and 5.
-5. Score at least 17 of 24 on your capstone charter and complete two peer reviews.
+5. Submit your capstone charter and score at least 17 of 24 on the rubric (if you score below 17, you may revise once and resubmit).
+6. Complete the peer-review calibration exercise and two peer reviews.
 
 Attending live sessions is encouraged but not required. You may download your charter and peer feedback to keep. The certificate recognizes completion of the course requirements; [information about continuing-education units or academic credit, if any, will be provided by the course team].
 
@@ -228,6 +229,7 @@ Attending live sessions is encouraged but not required. You may download your ch
 **Will the course tell me which AI is best?** No. Products change quickly, and the best choice depends on your tasks. The course teaches you to find out for yourself.
 
 **Is this course for beginners?** Yes. It assumes only basic computer skills. Participants with more experience tend to benefit from the evidence, evaluation and policy material.
+
 
 ---
 
