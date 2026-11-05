@@ -820,3 +820,5 @@ One headline says AI will cure disease and end poverty; another says it could en
 - Tetlock, P. E. (2005). *Expert political judgment: How good is it? How can we know?* Princeton University Press.
 
 ---
+
+Created: 11/04/2026 (C. Lizárraga) 
