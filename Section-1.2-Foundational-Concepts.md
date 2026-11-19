@@ -802,11 +802,14 @@ Can an AI that drafts a polished report in seconds fail to count the letters in 
 - Dell'Acqua, F., McFowland, E., Mollick, E. R., Lifshitz-Assaf, H., Kellogg, K., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 - Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. *Science, 381*(6654), 187–192. https://doi.org/10.1126/science.adh2586
 - Brynjolfsson, E., Li, D., & Raymond, L. R. (2025). Generative AI at work. *The Quarterly Journal of Economics, 140*(2), 889–942. (Working paper version: NBER Working Paper 31161, 2023.)
-- Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences.*
+- Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences.* https://www.pnas.org/doi/pdf/10.1073/pnas.2422633122
 
 *Also cited:* Mollick, E. (2023). Centaurs and cyborgs on the jagged frontier. *One Useful Thing* (essay), https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged
 
 
 ***
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 11/19/2026 (C. Lizárraga)
+
+----
