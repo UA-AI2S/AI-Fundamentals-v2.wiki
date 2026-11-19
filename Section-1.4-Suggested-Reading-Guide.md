@@ -63,7 +63,7 @@ Pick **one** path. None is required.
 
 **Technical path (for those who want the mechanism)**
 1. Lee & Trott, [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with) (the sections on word vectors and the transformer, 10 min)
-2. The abstract and Figure 2 of Ouyang et al. (2022), *Training language models to follow instructions with human feedback* (5 min)
+2. The abstract and Figure 2 of Ouyang et al. (2022), [*Training language models to follow instructions with human feedback*](https://arxiv.org/pdf/2203.02155) (5 min)
 
 **If you have only 15 minutes before a deadline:** reread the *Key takeaways* above, the Part B checklist for the chapter you found hardest, and the SEATS table in the Course Guide.
 
@@ -86,4 +86,8 @@ Pick **one** path. None is required.
 
 ***
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 11/19/2026 (C. Lizárraga)
+
+---
+
