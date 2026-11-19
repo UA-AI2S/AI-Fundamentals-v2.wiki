@@ -23,7 +23,6 @@ You do not need to write code or know advanced mathematics. You do need curiosit
 | **Tools needed** | A computer or tablet, reliable internet and access to any mainstream AI assistant (free versions are fine) |
 | **Assessment** | 25 short chapter quizzes, module activities, 10 reflective journal entries, a three-run Personal Eval Set, a capstone charter and two peer reviews. There is no final exam |
 | **Credential** | Certificate of Completion |
-| **Dates, cost, platform, contact** | [To be announced by the course team for each cohort] |
 
 ---
 
@@ -45,7 +44,7 @@ You do not need to write code or know advanced mathematics. You do need curiosit
 
 Many introductory AI courses concentrate on tool tricks, prompt templates or a tour of product features, which can become outdated within months. This course is built differently:
 
-1. **Judgment first, tools second.** The central skill is deciding *when, how much and on what terms* to trust AI. A five-step routine, the **SEATS check** (Source, Evidence, Alternatives, Test, Stakes), is practiced in every module, so you can apply it to tools that do not exist yet.
+1. **Judgment first, tools second.** The central skill is deciding *when, how much and on what terms* to trust AI. A five-step routine, the **SEATS check** (**Source, Evidence, Alternatives, Test, Stakes**), is practiced in every module, so you can apply it to tools that do not exist yet.
 2. **Evidence-based and honest about uncertainty.** Lessons are grounded in published studies and official reports, each chapter lists the sources behind its factual claims, and every claim is placed in an **evidence tier** (peer-reviewed, preprint, institutional report, press). Where the evidence is early, mixed or contested, the course says so.
 3. **Your own work is the laboratory.** You test AI on your own tasks, build a **Personal Eval Set**, run it three times as tools change, and use the results to decide what to delegate. Learning is not tied to a single product.
 4. **Designed around how people learn.** The course follows Bloom's taxonomy, moving from remembering and understanding, through applying and analyzing, to evaluating and creating. Each chapter's five exercises climb the same ladder.
@@ -115,7 +114,6 @@ You work through the modules at your own pace, in order. Each one opens when you
 | **Catch-up** | Between modules | Protected time to finish a module, retake quizzes or ask for help; no new content is released |
 | **Wrap-up and showcase** | After Module 5 | Close the course and share your charter with the group |
 
-Attendance at these sessions is encouraged but is not required for the certificate. Recordings or notes are shared. Dates and the meeting platform are announced for each cohort.
 
 ### How every module is organized
 
@@ -188,7 +186,7 @@ Participants who complete all requirements receive a **Certificate of Completion
 5. Submit your capstone charter and score at least 17 of 24 on the rubric (if you score below 17, you may revise once and resubmit).
 6. Complete the peer-review calibration exercise and two peer reviews.
 
-Attending live sessions is encouraged but not required. You may download your charter and peer feedback to keep. The certificate recognizes completion of the course requirements; [information about continuing-education units or academic credit, if any, will be provided by the course team].
+The certificate recognizes completion of the course requirements; [information about continuing-education units or academic credit, if any, will be provided by the course team].
 
 ---
 
@@ -233,4 +231,8 @@ Attending live sessions is encouraged but not required. You may download your ch
 
 ---
 
-Created: 11/04/2026 (C. Lizárraga)
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 11/19/2026 (C. Lizárraga)
+
+---
+
