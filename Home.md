@@ -29,7 +29,7 @@ Self-paced courses work best when learners have a few shared anchor points. To r
 | **Wrap-up and showcase** | At the end, after Module 5 | Close the course and share capstone work (your Personal AI Use Charter) with the group |
 | **Weekly office hour** | Weekly during the course (optional) | Moderated drop-in session for questions, discussion and feedback on exercises and activities |
 
-All four slots support the self-paced materials; none of them replaces the content in the modules. Exact dates, durations and the meeting platform are announced by the course team when each cohort opens, and recordings or notes are shared for anyone who cannot attend live.
+All four slots support the self-paced materials; none of them replaces the content in the modules.
 
 ## 2. Course learning outcomes
 
