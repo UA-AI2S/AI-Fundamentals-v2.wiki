@@ -100,7 +100,7 @@ Critical thinking is the core skill of this course, because a fluent AI answer i
 | **T**est | Can I check it myself? | Another source, a calculation, your own knowledge |
 | **S**takes | What happens if it is wrong, and how much checking does that justify? | A fun fact vs. a grade, a health decision or a job application |
 
-The higher the stakes, the more steps you run. You will rate your own SEATS habits at the start of the course (Field Journal Entry 1) and again at the end (Entry 10).
+The higher the stakes, the more steps you run. You will rate your own **SEATS** habits at the start of the course (Field Journal Entry 1) and again at the end (Entry 10).
 
 **Evidence tiers used in this course**
 
@@ -188,4 +188,7 @@ Each module is saved in two parts, because of file-size limits. A participant-fa
 *Review note: facts that change quickly (laws, product features, energy figures, survey results) are stated as of October 2026 and are checked every six months.*
 -->
 
-Created: 11/04/2026 (C. Lizárraga)
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 11/19/2026 (C. Lizárraga)
+
+---
