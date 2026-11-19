@@ -52,6 +52,11 @@ This short activity starts the thread that leads to your Personal Eval Set (Modu
 | Task | Frontier guess | Stakes | Starting posture | Why |
 |---|---|---|---|---|
 | 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| ... | | | | |
+| 10 | | | | |
+
 
 **Completion criteria:** ten tasks with all four columns completed, two tasks circled, and a two-sentence note on what surprised you while filling it in.
 
@@ -103,4 +108,7 @@ This short activity starts the thread that leads to your Personal Eval Set (Modu
 
 ---
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 11/19/2026 (C. Lizárraga)
+
+---
