@@ -48,10 +48,10 @@ Most headlines describe rung 1 as if it were rung 3 or 4. Learning to ask "which
 
 **Evidence tiers.** Not all sources about AI in science deserve equal weight. This course uses four tiers:
 
-1. **Peer-reviewed** journal or conference papers: strongest, but not a guarantee (Chapter 2.5).
-2. **Preprints and working papers:** current and often valuable, but not yet reviewed.
-3. **Institutional reports** from universities, governments or international agencies: usually careful; check who funded them.
-4. **Press, blogs and company announcements:** useful for orientation; always trace back to the original.
+1. [**Peer-reviewed**](https://en.wikipedia.org/wiki/Peer_review) journal or conference papers: strongest, but not a guarantee (Chapter 2.5).
+2. [**Preprints and working papers:**](https://en.wikipedia.org/wiki/Preprint) current and often valuable, but not yet reviewed.
+3. [**Institutional reports**](https://en.wikipedia.org/wiki/Report) from universities, governments or international agencies: usually careful; check who funded them.
+4. [**Press, blogs and company announcements:**](https://en.wikipedia.org/wiki/News_media) useful for orientation; always trace back to the original.
 
 Tiers help you decide where to start, not what to conclude. A strong paper can be wrong, and a company blog can describe something real. The tier tells you how much checking has already been done by others, and how much is left for you.
 
@@ -78,9 +78,9 @@ Tiers help you decide where to start, not what to conclude. A strong paper can b
 |---|---|---|---|
 | **Start here** | [The 2026 AI Index Report, Science chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report) — Stanford HAI | Institutional report (web summary) · about 12 min | Shows both the rapid growth of AI in science and its weak spots |
 | Optional | [The Nobel Prize in Physics 2024](https://www.nobelprize.org/prizes/physics/2024/summary/) and [in Chemistry 2024](https://www.nobelprize.org/prizes/chemistry/2024/summary/) — Nobel Prize Outreach | Official prize pages | Authoritative statements of what each prize recognized |
-| Optional | Wang et al., Scientific discovery in the age of artificial intelligence, *Nature* (2023) | Peer-reviewed review | A broad survey of how AI is used across the research process |
+| Optional | Wang et al., [Scientific discovery in the age of artificial intelligence](https://www.nature.com/articles/s41586-023-06221-2), *Nature* (2023) | Peer-reviewed review | A broad survey of how AI is used across the research process |
 | Advanced | Messeri & Crockett, "Artificial intelligence and illusions of understanding in scientific research," *Nature* 627, 49–58 (2024), [doi:10.1038/s41586-024-07146-0](https://doi.org/10.1038/s41586-024-07146-0) | Peer-reviewed perspective | The full argument |
-| Advanced | Krenn et al., On scientific understanding with artificial intelligence, *Nature Reviews Physics* (2022) | Peer-reviewed perspective | A philosophical look at prediction versus understanding |
+| Advanced | Krenn et al., [On scientific understanding with artificial intelligence](https://www.nature.com/articles/s42254-022-00518-3), *Nature Reviews Physics* (2022) | Peer-reviewed perspective | A philosophical look at prediction versus understanding |
 
 #### Quiz 2.1 (8 minutes; 80% to pass; retakes allowed)
 
@@ -177,8 +177,8 @@ Tiers help you decide where to start, not what to conclude. A strong paper can b
 #### Highly cited publications mentioned in this lesson
 
 - Messeri, L., & Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. *Nature, 627*, 49–58. https://doi.org/10.1038/s41586-024-07146-0
-- Wang, H., et al. (2023). Scientific discovery in the age of artificial intelligence. *Nature, 620.*
-- Krenn, M., et al. (2022). On scientific understanding with artificial intelligence. *Nature Reviews Physics, 4.*
+- Wang, H., et al. (2023). [Scientific discovery in the age of artificial intelligence](https://www.nature.com/articles/s41586-023-06221-2). *Nature, 620.*
+- Krenn, M., et al. (2022). [On scientific understanding with artificial intelligence](https://www.nature.com/articles/s42254-022-00518-3). *Nature Reviews Physics, 4.*
 
 *Also cited:* Nobel Prize Outreach (2024), The Nobel Prize in Physics 2024 and The Nobel Prize in Chemistry 2024, https://www.nobelprize.org; Stanford HAI (2026), *The AI Index 2026 Annual Report*, https://hai.stanford.edu/ai-index/2026-ai-index-report
 
@@ -194,9 +194,9 @@ For about 50 years, working out the shape of a single protein could take months 
 
 #### Lesson
 
-**Why protein shape matters.** Proteins do most of the work in living cells: they carry oxygen, fight infections and build tissue. A protein is a chain of amino acids that folds into a specific three-dimensional shape, and the shape determines what it does, much as the shape of a key determines which lock it opens. For decades, scientists have known that the sequence of amino acids largely determines the shape, but predicting the shape from the sequence remained one of biology's hardest problems. Experimental methods, such as X-ray crystallography, are accurate but slow and expensive: determining a single structure can take months to years of painstaking effort (Jumper et al., 2021).
+[**Why protein shape matters.**](https://en.wikipedia.org/wiki/Protein_structure) Proteins do most of the work in living cells: they carry oxygen, fight infections and build tissue. A protein is a chain of amino acids that folds into a specific three-dimensional shape, and the shape determines what it does, much as the shape of a key determines which lock it opens. For decades, scientists have known that the sequence of amino acids largely determines the shape, but predicting the shape from the sequence remained one of biology's hardest problems. Experimental methods, such as X-ray crystallography, are accurate but slow and expensive: determining a single structure can take months to years of painstaking effort (Jumper et al., 2021).
 
-**AlphaFold.** In 2020, Google DeepMind's AlphaFold2 entered CASP14, a blind competition in which predictors are judged against structures that experiments have measured but not yet published. The system predicted protein structures with accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods (Jumper et al., 2021). AlphaFold learned from databases of structures that scientists had measured over decades. This work was recognized by half of the 2024 Nobel Prize in Chemistry, shared by Demis Hassabis and John Jumper; the other half went to David Baker for computational protein design.
+[**AlphaFold.**](https://en.wikipedia.org/wiki/AlphaFold) In 2020, [Google DeepMind's](https://en.wikipedia.org/wiki/Google_DeepMind) AlphaFold2 entered CASP14, a blind competition in which predictors are judged against structures that experiments have measured but not yet published. The system predicted protein structures with accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods (Jumper et al., 2021). AlphaFold learned from databases of structures that scientists had measured over decades. This work was recognized by half of the 2024 Nobel Prize in Chemistry, shared by Demis Hassabis and John Jumper; the other half went to David Baker for computational protein design.
 
 **From a method to a public resource.** DeepMind and the European Bioinformatics Institute released predicted structures in a free database. The release began with the human proteome and other model organisms (Tunyasuvunakool et al., 2021) and grew from roughly 300,000 structures in 2021 to more than 214 million by late 2023 (Varadi et al., 2024). Scientists who had never done structural biology could now look up a predicted shape in seconds. A later version, AlphaFold 3, extends predictions to complexes of proteins with DNA, RNA, small molecules and other partners (Abramson et al., 2024).
 
