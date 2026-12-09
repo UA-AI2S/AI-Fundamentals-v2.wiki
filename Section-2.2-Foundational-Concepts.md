@@ -330,13 +330,13 @@ The Stanford AI Index 2026 reports that the evidence is thin. In a review of mor
 #### Highly cited publications mentioned in this lesson
 
 - Jumper, J., et al. (2021). Highly accurate protein structure prediction with AlphaFold. *Nature, 596*, 583–589. https://doi.org/10.1038/s41586-021-03819-2
-- Tunyasuvunakool, K., et al. (2021). Highly accurate protein structure prediction for the human proteome. *Nature, 596.*
-- Varadi, M., et al. (2024). AlphaFold Protein Structure Database in 2024: Providing structure coverage for over 214 million protein sequences. *Nucleic Acids Research, 52*(D1), D368–D375. https://doi.org/10.1093/nar/gkad1011
-- Abramson, J., et al. (2024). Accurate structure prediction of biomolecular interactions with AlphaFold 3. *Nature, 630.*
-- Esteva, A., et al. (2017). Dermatologist-level classification of skin cancer with deep neural networks. *Nature, 542.*
-- Topol, E. J. (2019). High-performance medicine: The convergence of human and artificial intelligence. *Nature Medicine, 25*, 44–56. https://doi.org/10.1038/s41591-018-0300-7
+- Tunyasuvunakool, K., et al. (2021). [Highly accurate protein structure prediction for the human proteome](https://www.nature.com/articles/s41586-021-03828-1). *Nature, 596.*
+- Varadi, M., et al. (2024). [AlphaFold Protein Structure Database in 2024: Providing structure coverage for over 214 million protein sequences](https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/). *Nucleic Acids Research, 52*(D1), D368–D375. https://doi.org/10.1093/nar/gkad1011
+- Abramson, J., et al. (2024). [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://www.nature.com/articles/s41586-024-07487-w). *Nature, 630.*
+- Esteva, A., et al. (2017). [Dermatologist-level classification of skin cancer with deep neural networks](https://www.nature.com/articles/nature21056). *Nature, 542.*
+- Topol, E. J. (2019). [High-performance medicine: The convergence of human and artificial intelligence](https://www.nature.com/articles/s41591-018-0300-7). *Nature Medicine, 25*, 44–56. https://doi.org/10.1038/s41591-018-0300-7
 
-*Also cited:* Stanford HAI (2026), *The AI Index 2026 Annual Report* (Medicine chapter); Brodeur, P., Goh, E., Rodman, A., & Chen, J. H. (2026), *The State of Clinical AI*, ARISE network (as summarized by Stanford Medicine, January 2026).
+*Also cited:* [Stanford HAI (2026), *The AI Index 2026 Annual Report*](https://hai.stanford.edu/ai-index/2026-ai-index-report) ([Medicine chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine)); Brodeur, P., Goh, E., Rodman, A., & Chen, J. H. (2026), [*The State of Clinical AI*](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629876/), ARISE network (as summarized by Stanford Medicine, January 2026).
 
 ---
 
@@ -350,7 +350,7 @@ Can an AI read a book that no one has been able to open for nearly 2,000 years? 
 
 #### Lesson
 
-**Reading the Herculaneum scrolls.** When Mount Vesuvius erupted in 79 AD, it buried a library of papyrus scrolls in the Roman town of Herculaneum and carbonized them. The scrolls are so fragile that unrolling them destroys them. In March 2023, the **Vesuvius Challenge**, an open global competition launched by Nat Friedman, Daniel Gross and the computer scientist Brent Seales, offered prizes for reading them without opening them. Contestants combined high-resolution X-ray scans, software that virtually "unrolls" the scrolls (a step called *segmentation*), and machine-learning models trained to detect the faint traces of carbon ink (*ink detection*).
+**Reading the [Herculaneum scrolls](https://en.wikipedia.org/wiki/Herculaneum_papyri).** When Mount Vesuvius erupted in 79 AD, it buried a library of papyrus scrolls in the Roman town of Herculaneum and carbonized them. The scrolls are so fragile that unrolling them destroys them. In March 2023, the **Vesuvius Challenge**, an open global competition launched by Nat Friedman, Daniel Gross and the computer scientist Brent Seales, offered prizes for reading them without opening them. Contestants combined high-resolution X-ray scans, software that virtually "unrolls" the scrolls (a step called *segmentation*), and machine-learning models trained to detect the faint traces of carbon ink (*ink detection*).
 
 In October 2023, Luke Farritor won the First Letters Prize for detecting a Greek word meaning "purple." The Grand Prize, announced on 5 February 2024, required four passages of 140 characters each with at least 85% of characters recoverable. It went to a team of three students, Youssef Nader, Luke Farritor and Julian Schilliger, whose submission recovered more than 2,000 characters across 15 columns of text, an estimated 5% of the scroll. Papyrologists, the specialists in ancient texts, assessed the submissions; the passages discuss music, food and how to enjoy life's pleasures. In June 2026, the project announced that an entire scroll, PHerc. 1667, had been virtually unwrapped and read end to end without being opened, and offered a $1 million prize for the next full reading.
 
@@ -400,7 +400,7 @@ The authors concluded that the findings raise serious concerns about the quality
 | Optional | [An entire Herculaneum scroll has been read for the first time](https://scrollprize.org/firstscroll) — Vesuvius Challenge | Project announcement · 2026 | The 2026 milestone |
 | Optional | Bisbee et al., "Synthetic Replacements for Human Survey Data? The Perils of Large Language Models," *Political Analysis* 32(4), 401–416 (2024), [doi:10.1017/pan.2024.5](https://doi.org/10.1017/pan.2024.5) | Peer-reviewed | A careful test of AI "survey respondents"; read the abstract and conclusion |
 | Advanced | Argyle et al., "Out of One, Many: Using Language Models to Simulate Human Samples," *Political Analysis* 31(3), 337–351 (2023), [doi:10.1017/pan.2023.2](https://doi.org/10.1017/pan.2023.2) | Peer-reviewed | The more optimistic study that introduced "silicon samples" |
-| Advanced | Crockett et al., AI surrogates and illusions of generalizability in cognitive science, *Trends in Cognitive Sciences* (2025) | Peer-reviewed commentary | A short argument about the risks of replacing human participants |
+| Advanced | Crockett et al., [AI surrogates and illusions of generalizability in cognitive science](https://www.sciencedirect.com/science/article/pii/S1364661325002517), *Trends in Cognitive Sciences* (2025) | Peer-reviewed commentary | A short argument about the risks of replacing human participants |
 
 #### Quiz 2.3 (8 minutes; 80% to pass; retakes allowed)
 
@@ -498,7 +498,7 @@ The authors concluded that the findings raise serious concerns about the quality
 
 - Argyle, L. P., Busby, E. C., Fulda, N., Gubler, J. R., Rytting, C., & Wingate, D. (2023). Out of one, many: Using language models to simulate human samples. *Political Analysis, 31*(3), 337–351. https://doi.org/10.1017/pan.2023.2
 - Bisbee, J., Clinton, J. D., Dorff, C., Kenkel, B., & Larson, J. M. (2024). Synthetic replacements for human survey data? The perils of large language models. *Political Analysis, 32*(4), 401–416. https://doi.org/10.1017/pan.2024.5
-- Crockett, M. J., et al. (2025). AI surrogates and illusions of generalizability in cognitive science. *Trends in Cognitive Sciences.*
+- Crockett, M. J., et al. (2025). [AI surrogates and illusions of generalizability in cognitive science](https://www.sciencedirect.com/science/article/pii/S1364661325002517). *Trends in Cognitive Sciences.*
 
 *Also cited:* Vesuvius Challenge (2024, February 5), "Vesuvius Challenge 2023 Grand Prize awarded: we can read the first scroll!", https://scrollprize.org/grandprize; Vesuvius Challenge (2026, June), "An entire Herculaneum scroll has been read for the first time," https://scrollprize.org/firstscroll
 
@@ -562,7 +562,7 @@ Two patterns repeat across these studies: **gains are largest for less experienc
 | Optional | [GenCast predicts weather and the risks of extreme conditions with state-of-the-art accuracy](https://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/) — Google DeepMind | Company announcement (press tier) · 2024 | A plain-language account of the method; compare its claims with the paper |
 | Optional | [The 2026 AI Index Report, Economy chapter](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Stanford HAI | Institutional report | Summary of productivity studies across industries |
 | Advanced | Price et al., "Probabilistic weather forecasting with machine learning," *Nature* 637, 84–90 (2025), [doi:10.1038/s41586-024-08252-9](https://doi.org/10.1038/s41586-024-08252-9) | Peer-reviewed | GenCast; read the abstract and introduction |
-| Advanced | Brynjolfsson, Li & Raymond, "Generative AI at Work," *Quarterly Journal of Economics* 140(2), 889–942 (2025) | Peer-reviewed | Field evidence from more than 5,000 customer-support agents |
+| Advanced | Brynjolfsson, Li & Raymond, ["Generative AI at Work"](https://academic.oup.com/qje/article/140/2/889/7990658), *Quarterly Journal of Economics* 140(2), 889–942 (2025) | Peer-reviewed | Field evidence from more than 5,000 customer-support agents |
 
 #### Quiz 2.4 (8 minutes; 80% to pass; retakes allowed)
 
@@ -662,7 +662,7 @@ Two patterns repeat across these studies: **gains are largest for less experienc
 - Brynjolfsson, E., Li, D., & Raymond, L. R. (2025). Generative AI at work. *The Quarterly Journal of Economics, 140*(2), 889–942. (Working paper version: NBER Working Paper 31161, 2023. https://doi.org/10.3386/w31161)
 - Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T. (2026). The effects of generative AI on high-skilled work: Evidence from three field experiments with software developers. *Management Science.* https://doi.org/10.1287/mnsc.2025.00535
 - Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
-- Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences.*
+- Bastani, H., et al. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122). *Proceedings of the National Academy of Sciences.*
 - Lam, R., et al. (2023). Learning skillful medium-range global weather forecasting. *Science, 382*(6677), 1416–1421. https://doi.org/10.1126/science.adi2336
 - Price, I., et al. (2025). Probabilistic weather forecasting with machine learning. *Nature, 637*, 84–90. https://doi.org/10.1038/s41586-024-08252-9
 
@@ -678,7 +678,7 @@ A study reports that AI predicts a disease, a conflict or a market crash with 95
 
 #### Lesson
 
-**Data leakage.** To know whether a model works, researchers test it on data it has not seen during training, the **test set**. **Data leakage** happens when information from outside the training data, typically from the test set, slips into the training process, so the model is partly tested on answers it has already seen. It is like a student who sees the exam questions in advance: the score looks impressive but says little about real ability. Leakage can be subtle. It occurs, for example, when the same patient appears in both training and test data, when data are split in a way that ignores time, or when the model is given information that would not be available at the time of a real prediction.
+[**Data leakage.**](https://en.wikipedia.org/wiki/Leakage_(machine_learning)) To know whether a model works, researchers test it on data it has not seen during training, the **test set**. **Data leakage** happens when information from outside the training data, typically from the test set, slips into the training process, so the model is partly tested on answers it has already seen. It is like a student who sees the exam questions in advance: the score looks impressive but says little about real ability. Leakage can be subtle. It occurs, for example, when the same patient appears in both training and test data, when data are split in a way that ignores time, or when the model is given information that would not be available at the time of a real prediction.
 
 **How common is it?** Researchers at Princeton (Kapoor & Narayanan, 2023) surveyed reviews of machine-learning-based research in many fields. They found 22 papers across 17 fields that document leakage, collectively affecting at least **294 papers**. The authors stress that this is a lower bound, not a systematic count. They also provide a taxonomy of eight types of leakage and propose "model info sheets," a checklist in which authors document why their model is free from each type. In one case study on predicting civil wars, they found that papers claiming complex machine-learning models outperformed older statistical methods could not be reproduced once leakage was corrected, and the complex models did not perform substantively better than a decades-old logistic regression.
 
