@@ -19,22 +19,22 @@ Choose a recent news story, video or social-media post that claims AI discovered
 
 **Audit template**
 
-| Item | Your notes |
-|---|---|
-| The claim, as stated | |
-| Where you found it (outlet, date) | |
-| Original source (title, authors, link) | |
-| Evidence tier | |
-| Claim-ladder rung supported by the evidence | |
-| What the study actually did (data, method, sample) | |
-| Does the headline match the source? | |
-| Warning signs found (Chapter 2.5) | |
-| **S**ource: who produced the claim, and what might they want? | |
-| **E**vidence: how strong is it? | |
-| **A**lternatives: what else could explain the result? | |
-| **T**est: what did you check, and what would you still need? | |
-| **S**takes: what happens if people act on this claim and it is wrong? | |
-| Your verdict and confidence (low, medium, high) | |
+| | Item | Your notes |
+| :--: |---|---|
+| 1 | The claim, as stated | |
+| 2 | Where you found it (outlet, date) | |
+| 3 | Original source (title, authors, link) | |
+| 4 | Evidence tier | |
+| 5 | Claim-ladder rung supported by the evidence | |
+| 6 | What the study actually did (data, method, sample) | |
+| 7 | Does the headline match the source? | |
+| 8 | Warning signs found (Chapter 2.5) | |
+| 9 | **S**ource: who produced the claim, and what might they want? | |
+| 10 | **E**vidence: how strong is it? | |
+| 11 |**A**lternatives: what else could explain the result? | |
+| 12 | **T**est: what did you check, and what would you still need? | |
+| 13 | **S**takes: what happens if people act on this claim and it is wrong? | |
+| 14 | Your verdict and confidence (low, medium, high) | |
 
 **Completion criteria:** all template rows completed, including all five SEATS steps; a 150–200-word assessment of whether the claim is supported; a statement of which AI tool you used, if any, and how. If you used an AI tool to find or summarize the source, state that you checked the original yourself.
 
