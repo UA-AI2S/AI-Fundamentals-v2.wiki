@@ -114,3 +114,4 @@ In AI-science stories, the **Evidence** and **Test** steps matter most. Before s
 ---
 
 Created: 11/04/2026 (C. Lizárraga) 
+Updated: 12/09/2026 (C. Lizárraga) 
