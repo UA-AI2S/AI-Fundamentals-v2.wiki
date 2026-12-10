@@ -529,8 +529,8 @@ Two patterns repeat across these studies: **gains are largest for less experienc
 
 **AI weather forecasting.** Traditional weather forecasts come from physics-based models that run on supercomputers. Machine-learning models now match or beat them on many measures.
 
-- **GraphCast** (Google DeepMind) is a machine-learning model trained directly on decades of reanalysis data. It produces a 10-day global forecast at 0.25° resolution in under a minute on a single Google Cloud TPU, and the authors report that it outperformed the most accurate operational deterministic system on 90% of 1,380 verification targets (Lam et al., 2023).
-- **GenCast** extends the idea to probabilistic forecasts. Weather cannot be predicted perfectly, so forecasters run *ensembles*, many forecasts showing a range of possible outcomes. GenCast generates 15-day ensembles. Trained on four decades of data up to 2018 and tested on data from 2019, it was more accurate than the European Centre for Medium-Range Weather Forecasts' ensemble system (ENS) on 97.2% of 1,320 combinations of variables and lead times. A forecast takes about 8 minutes on a single TPU, compared with hours on a supercomputer for traditional ensembles (Price et al., 2025).
+- [**GraphCast**](https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/) (Google DeepMind) is a machine-learning model trained directly on decades of reanalysis data. It produces a 10-day global forecast at 0.25° resolution in under a minute on a single Google Cloud TPU, and the authors report that it outperformed the most accurate operational deterministic system on 90% of 1,380 verification targets (Lam et al., 2023).
+- [**GenCast**](https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/) extends the idea to probabilistic forecasts. Weather cannot be predicted perfectly, so forecasters run *ensembles*, many forecasts showing a range of possible outcomes. GenCast generates 15-day ensembles. Trained on four decades of data up to 2018 and tested on data from 2019, it was more accurate than the European Centre for Medium-Range Weather Forecasts' ensemble system (ENS) on 97.2% of 1,320 combinations of variables and lead times. A forecast takes about 8 minutes on a single TPU, compared with hours on a supercomputer for traditional ensembles (Price et al., 2025).
 
 **Built on decades of public science.** These AI models learned from decades of reanalysis data, which are historical weather records reconstructed by physics-based models from observations collected by public weather services. They also need the current state of the atmosphere, produced by traditional systems, as their starting point. The developers themselves note that traditional models remain essential for this work. AI forecasting builds on, rather than replaces, the public scientific infrastructure behind it.
 
@@ -830,4 +830,5 @@ These warning signs map directly onto the **Evidence**, **Alternatives** and **T
 
 ***
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 12/09/2026 (C. Lizárraga) 
