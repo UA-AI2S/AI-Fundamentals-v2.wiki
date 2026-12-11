@@ -11,7 +11,7 @@
 
 #### Lesson
 
-**Three modes of working.** The AI Fluency framework developed by Rick Dakan and Joseph Feller (and used in Anthropic's educational materials) distinguishes three ways people interact with AI:
+**Three modes of working.** The [AI Fluency framework](https://eprints.teachingandlearning.ie/id/eprint/6805/) developed by Rick Dakan and Joseph Feller (and used in [Anthropic's educational materials](https://academy.claude.com/courses/ai-fluency-framework-foundations)) distinguishes three ways people interact with AI:
 
 - **Automation:** the AI performs a specific task that you have defined, such as reformatting references or extracting dates from a set of emails.
 - **Augmentation:** you and the AI work as thinking partners, going back and forth, for example when drafting a report, exploring options or critiquing an argument.
@@ -78,10 +78,10 @@ The answers place the task in one of four zones:
 
 | | Resource | Type · time | Why it is useful |
 |---|---|---|---|
-| **Start here** | Dakan & Feller, AI Fluency framework — the free introductory course from Anthropic (search "Anthropic AI Fluency Framework & Foundations") | Online course materials · read the framework overview, about 10 min | Source of the three modes and the 4Ds |
-| Optional | Dell'Acqua et al., "Navigating the jagged technological frontier" — read the abstract and the first results section | Peer-reviewed · 10 min | The evidence behind the jagged frontier |
+| **Start here** | Dakan & Feller, ["AI Fluency framework"](https://eprints.teachingandlearning.ie/id/eprint/6805/) — the free introductory course from Anthropic: ["Anthropic AI Fluency Framework & Foundations"](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Online course materials · read the framework overview, about 10 min | Source of the three modes and the 4Ds |
+| Optional | Dell'Acqua et al., ["Navigating the jagged technological frontier"](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838) — read the abstract and the first results section | Peer-reviewed · 10 min | The evidence behind the jagged frontier |
 | Optional | Your organization's AI-use or data policy | Internal · 10 min | Sets the limits on what you may share |
-| Advanced | Bastani et al. (2025), *PNAS* — introduction and Figure 1 | Peer-reviewed | The learning cost of unrestricted access (Chapter 3.5) |
+| Advanced | Bastani et al. (2025), [*PNAS*](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122) — introduction and Figure 1 | Peer-reviewed | The learning cost of unrestricted access (Chapter 3.5) |
 
 #### Quiz 3.1 (8 minutes; 80% to pass; retakes allowed)
 
@@ -177,7 +177,7 @@ The answers place the task in one of four zones:
 
 #### Highly cited publications mentioned in this lesson
 
-- Dakan, R., & Feller, J. *AI Fluency framework* (the 4D framework; educational materials published with Anthropic). Not a peer-reviewed publication.
+- Dakan, R., & Feller, J. [*AI Fluency framework*](https://eprints.teachingandlearning.ie/id/eprint/6805/) (the 4D framework; educational materials published with Anthropic). Not a peer-reviewed publication.
 - Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 
 ---
@@ -759,7 +759,7 @@ Reading these together using the evidence tiers: they point in the same directio
 
 | | Resource | Type · time | Why it is useful |
 |---|---|---|---|
-| **Start here** | Bastani et al., "Generative AI without guardrails can harm learning," *PNAS* (2025) — abstract and Figure 1 | Peer-reviewed · 10 min | Controlled evidence with a tutor-design comparison |
+| **Start here** | Bastani et al., ["Generative AI without guardrails can harm learning,](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122)" *PNAS* (2025) — abstract and Figure 1 | Peer-reviewed · 10 min | Controlled evidence with a tutor-design comparison |
 | Optional | Lee et al., CHI '25 — abstract and findings | Peer-reviewed conference paper · 10 min | Knowledge workers' own account of critical thinking with AI |
 | Optional | Budzyń et al., *The Lancet Gastroenterology & Hepatology* (2025) — abstract | Peer-reviewed · 5 min | A clinical warning signal and its limits |
 | Advanced | Risko & Gilbert, "Cognitive Offloading," *Trends in Cognitive Sciences* (2016) | Peer-reviewed review · 20 min | The theoretical framework for deciding what to offload |
@@ -859,8 +859,8 @@ Reading these together using the evidence tiers: they point in the same directio
 #### Highly cited publications mentioned in this lesson
 
 - Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences, 20*(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
-- Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences.*
-- Budzyń, K., et al. (2025). Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: A multicentre, observational study. *The Lancet Gastroenterology & Hepatology.*
+- Bastani, H., et al. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics.](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122) *Proceedings of the National Academy of Sciences.*
+- Budzyń, K., et al. (2025). [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: A multicentre, observational study](https://www.thelancet.com/journals/langas/article/PIIS2468-12532500133-5/abstract). *The Lancet Gastroenterology & Hepatology.*
 - Lee, H.-P., et al. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. *Proceedings of CHI '25.* https://doi.org/10.1145/3706598.3713778
 - Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 
