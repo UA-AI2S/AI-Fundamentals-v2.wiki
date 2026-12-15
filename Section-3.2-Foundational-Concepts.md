@@ -178,7 +178,7 @@ The answers place the task in one of four zones:
 #### Highly cited publications mentioned in this lesson
 
 - Dakan, R., & Feller, J. [*AI Fluency framework*](https://eprints.teachingandlearning.ie/id/eprint/6805/) (the 4D framework; educational materials published with Anthropic). Not a peer-reviewed publication.
-- Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
+- Dell'Acqua, F., et al. (2026). [Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality]((https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)). *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 
 ---
 
@@ -251,8 +251,8 @@ Both help when you are not yet sure what you want, and both address the problem-
 |---|---|---|---|
 | **Start here** | MIT Sloan Teaching & Learning Technologies, "Effective Prompts for AI: The Essentials" (mitsloanedtech.mit.edu/ai/basics/effective-prompts/) | University guide (institutional tier) · 2023 · about 10 min | A readable overview of context, specificity and iteration; compare it with the six-part brief |
 | Optional | Your AI provider's own prompting guide (for example, from Anthropic, OpenAI, Google or Microsoft) | Company documentation (press tier) · 15 min | Tool-specific tips; treat as advice, not evidence |
-| Optional | White et al., "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT" (arXiv:2302.11382) — skim the pattern list | Preprint · 10 min | The 16-pattern catalog |
-| Advanced | Sclar et al., "Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design" (arXiv:2310.11324) | Preprint; published at ICLR 2024 | Evidence on prompt-format sensitivity |
+| Optional | White et al., ["A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT"](https://arxiv.org/abs/2302.11382) (arXiv:2302.11382) — skim the pattern list | Preprint · 10 min | The 16-pattern catalog |
+| Advanced | Sclar et al., ["Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design"](https://arxiv.org/abs/2310.11324) (arXiv:2310.11324) | Preprint; published at ICLR 2024 | Evidence on prompt-format sensitivity |
 
 #### Quiz 3.2 (8 minutes; 80% to pass; retakes allowed)
 
@@ -348,10 +348,10 @@ Both help when you are not yet sure what you want, and both address the problem-
 
 #### Highly cited publications mentioned in this lesson
 
-- Brown, T. B., et al. (2020). Language models are few-shot learners. *Advances in Neural Information Processing Systems, 33.* arXiv:2005.14165
-- Sclar, M., Choi, Y., Tsvetkov, Y., & Suhr, A. (2023). Quantifying language models' sensitivity to spurious features in prompt design, or: How I learned to start worrying about prompt formatting. arXiv:2310.11324 (published at *ICLR 2024*).
-- Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B., & Yang, Q. (2023). Why Johnny can't prompt: How non-AI experts try (and fail) to design LLM prompts. *Proceedings of CHI '23.* https://doi.org/10.1145/3544548.3581388
-- White, J., et al. (2023). A prompt pattern catalog to enhance prompt engineering with ChatGPT. arXiv:2302.11382
+- Brown, T. B., et al. (2020). [Language models are few-shot learners](https://arxiv.org/abs/2005.14165). *Advances in Neural Information Processing Systems, 33.* arXiv:2005.14165
+- Sclar, M., Choi, Y., Tsvetkov, Y., & Suhr, A. (2023). [Quantifying language models' sensitivity to spurious features in prompt design, or: How I learned to start worrying about prompt formatting](https://arxiv.org/abs/2310.11324). arXiv:2310.11324 (published at *ICLR 2024*).
+- Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B., & Yang, Q. (2023). [Why Johnny can't prompt: How non-AI experts try (and fail) to design LLM prompts](https://dl.acm.org/doi/full/10.1145/3544548.3581388). *Proceedings of CHI '23.* https://doi.org/10.1145/3544548.3581388
+- White, J., et al. (2023). [A prompt pattern catalog to enhance prompt engineering with ChatGPT](https://arxiv.org/abs/2302.11382). arXiv:2302.11382
 
 ---
 
