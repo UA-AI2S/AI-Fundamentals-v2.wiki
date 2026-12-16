@@ -249,7 +249,7 @@ Both help when you are not yet sure what you want, and both address the problem-
 
 | | Resource | Type · time | Why it is useful |
 |---|---|---|---|
-| **Start here** | MIT Sloan Teaching & Learning Technologies, "Effective Prompts for AI: The Essentials" (mitsloanedtech.mit.edu/ai/basics/effective-prompts/) | University guide (institutional tier) · 2023 · about 10 min | A readable overview of context, specificity and iteration; compare it with the six-part brief |
+| **Start here** | MIT Sloan Teaching & Learning Technologies, ["Effective Prompts for AI: The Essentials"](https://mitsloanedtech.mit.edu/ai/basics/effective-prompts/)  | University guide (institutional tier) · 2023 · about 10 min | A readable overview of context, specificity and iteration; compare it with the six-part brief |
 | Optional | Your AI provider's own prompting guide (for example, from Anthropic, OpenAI, Google or Microsoft) | Company documentation (press tier) · 15 min | Tool-specific tips; treat as advice, not evidence |
 | Optional | White et al., ["A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT"](https://arxiv.org/abs/2302.11382) (arXiv:2302.11382) — skim the pattern list | Preprint · 10 min | The 16-pattern catalog |
 | Advanced | Sclar et al., ["Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design"](https://arxiv.org/abs/2310.11324) (arXiv:2310.11324) | Preprint; published at ICLR 2024 | Evidence on prompt-format sensitivity |
