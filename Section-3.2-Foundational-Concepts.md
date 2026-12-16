@@ -427,7 +427,7 @@ With all three, an attacker's hidden instruction in untrusted content can tell t
 | **Start here** | Simon Willison, ["The lethal trifecta for AI agents"](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (simonwillison.net, June 2025) | Expert blog post (press tier) · about 10 min | The clearest short account of the trifecta |
 | Optional | [OWASP, Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/) (genai.owasp.org) — read the entries for LLM01 and LLM06 | Community security standard (institutional tier) · 15 min | Names the risks professionals use |
 | Optional | Your organization's policy on connecting AI tools to email, files or systems | Internal · 10 min | Defines what you may connect |
-| Advanced | Greshake et al., ["Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection"](https://arxiv.org/pdf/2302.12173) (arXiv:2302.12173) | Peer-reviewed workshop paper | The first systematic account of indirect prompt injection |
+| Advanced | Greshake et al., ["Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection"](https://arxiv.org/abs/2302.12173) (arXiv:2302.12173) | Peer-reviewed workshop paper | The first systematic account of indirect prompt injection |
 
 #### Quiz 3.3 (8 minutes; 80% to pass; retakes allowed)
 
@@ -523,9 +523,9 @@ With all three, an attacker's hidden instruction in untrusted content can tell t
 
 #### Highly cited publications mentioned in this lesson
 
-- Greshake, K., Abdelnabi, S., Mishra, S., Endres, C., Holz, T., & Fritz, M. (2023). Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection. *Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23).* arXiv:2302.12173
-- OWASP Gen AI Security Project. (2025). *OWASP Top 10 for LLM Applications 2025* (LLM01: Prompt Injection; LLM06: Excessive Agency). https://genai.owasp.org/llm-top-10/
-- Willison, S. (2025). The lethal trifecta for AI agents: Private data, untrusted content, and external communication. *simonwillison.net* (blog post, June 2025; not peer-reviewed).
+- Greshake, K., Abdelnabi, S., Mishra, S., Endres, C., Holz, T., & Fritz, M. (2023). [Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection](https://arxiv.org/abs/2302.12173). *Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23).* arXiv:2302.12173
+- OWASP Gen AI Security Project. (2025). [*OWASP Top 10 for LLM Applications 2025*](https://genai.owasp.org/llm-top-10/) (LLM01: Prompt Injection; LLM06: Excessive Agency). https://genai.owasp.org/llm-top-10/
+- Willison, S. (2025). [The lethal trifecta for AI agents: Private data, untrusted content, and external communication](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/). *simonwillison.net* (blog post, June 2025; not peer-reviewed).
 
 ---
 
