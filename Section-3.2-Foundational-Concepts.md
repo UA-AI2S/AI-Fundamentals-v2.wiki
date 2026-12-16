@@ -755,7 +755,7 @@ Reading these together using the evidence tiers: they point in the same directio
 | | Resource | Type · time | Why it is useful |
 |---|---|---|---|
 | **Start here** | Bastani et al., ["Generative AI without guardrails can harm learning,](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122)" *PNAS* (2025) — abstract and Figure 1 | Peer-reviewed · 10 min | Controlled evidence with a tutor-design comparison |
-| Optional | Lee et al., CHI '25 — abstract and findings | Peer-reviewed conference paper · 10 min | Knowledge workers' own account of critical thinking with AI |
+| Optional | Lee et al., [The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers](https://dl.acm.org/doi/full/10.1145/3706598.3713778) CHI '25 — abstract and findings | Peer-reviewed conference paper · 10 min | Knowledge workers' own account of critical thinking with AI |
 | Optional | Budzyń et al., [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study](https://www.thelancet.com/journals/langas/article/PIIS2468-12532500133-5/abstract) *The Lancet Gastroenterology & Hepatology* (2025) — abstract | Peer-reviewed · 5 min | A clinical warning signal and its limits |
 | Advanced | Risko & Gilbert, ["Cognitive Offloading,"](https://discovery.ucl.ac.uk/id/eprint/1508770/) *Trends in Cognitive Sciences* (2016) | Peer-reviewed review · 20 min | The theoretical framework for deciding what to offload |
 
