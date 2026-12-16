@@ -63,7 +63,7 @@ Pick **one** path. None is required.
 
 **Research path (for those who read papers)**
 1. The abstract and bias analysis in Zheng et al. (2023) (8 min)
-2. The abstract and discussion in Budzyń et al. (2025), noting the study design (7 min)
+2. The abstract and discussion in [Budzyń et al. (2025)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5070304), noting the study design (7 min)
 
 **If you have only 15 minutes before a deadline:** reread the *Key takeaways* above, the Part B checklist for the chapter you found hardest, and the SEATS table in the Course Guide.
 
@@ -90,4 +90,5 @@ Pick **one** path. None is required.
 
 ***
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 12/16/2026 (C. Lizárraga)
