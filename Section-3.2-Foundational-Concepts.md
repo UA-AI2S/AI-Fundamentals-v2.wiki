@@ -527,11 +527,6 @@ With all three, an attacker's hidden instruction in untrusted content can tell t
 - OWASP Gen AI Security Project. (2025). *OWASP Top 10 for LLM Applications 2025* (LLM01: Prompt Injection; LLM06: Excessive Agency). https://genai.owasp.org/llm-top-10/
 - Willison, S. (2025). The lethal trifecta for AI agents: Private data, untrusted content, and external communication. *simonwillison.net* (blog post, June 2025; not peer-reviewed).
 
-# Module 3 — Working with AI (Part 2 of 2)
-
-> **File:** Part 2 of 2 — Section 2, Chapters 3.4–3.5, Section 3 (Apply and Reflect) and Section 4 (Suggested Reading Guide). Part 1 (`Module_3_Working_with_AI.md`) contains Section 1 and Chapters 3.1–3.3.
-> **Time:** about 8 hours (480 minutes) for the whole module · **Guiding question:** How do I divide work between myself and AI, instruct it clearly, supervise it safely, test it on my own tasks and keep my own expertise strong?
-
 ---
 
 ### Chapter 3.4 — Testing AI on Your Own Work
@@ -596,10 +591,10 @@ For your own use, treat an AI judge as a **triage tool**, not a referee. Ask it 
 
 | | Resource | Type · time | Why it is useful |
 |---|---|---|---|
-| **Start here** | Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (arXiv:2306.05685) — read the abstract and the section on biases | Peer-reviewed (NeurIPS 2023) · 10 min | The foundation for both the promise and the limits of AI judges |
-| Optional | Shankar et al., "Who Validates the Validators?" (arXiv:2404.12272) — abstract and introduction | Peer-reviewed (UIST '24) · 10 min | Source of criteria drift |
+| **Start here** | Zheng et al., ["Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena"](https://arxiv.org/abs/2306.05685) (arXiv:2306.05685) — read the abstract and the section on biases | Peer-reviewed (NeurIPS 2023) · 10 min | The foundation for both the promise and the limits of AI judges |
+| Optional | Shankar et al., ["Who Validates the Validators?"](https://arxiv.org/abs/2404.12272) (arXiv:2404.12272) — abstract and introduction | Peer-reviewed (UIST '24) · 10 min | Source of criteria drift |
 | Optional | A short guide to writing evals from your AI provider's documentation | Company documentation (press tier) · 10 min | Practical templates; treat as advice, not evidence |
-| Advanced | Hamel Husain, "Your AI Product Needs Evals" (hamel.dev) | Practitioner essay · 15 min | A working engineer's view on looking at data and building evals |
+| Advanced | Hamel Husain, ["Your AI Product Needs Evals"](https://hamel.dev/blog/posts/evals/index.html) (hamel.dev) | Practitioner essay · 15 min | A working engineer's view on looking at data and building evals |
 
 #### Quiz 3.4 (8 minutes; 80% to pass; retakes allowed)
 
@@ -695,8 +690,8 @@ For your own use, treat an AI judge as a **triage tool**, not a referee. Ask it 
 
 #### Highly cited publications mentioned in this lesson
 
-- Zheng, L., et al. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. *Advances in Neural Information Processing Systems, 36* (Datasets and Benchmarks). arXiv:2306.05685
-- Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A., & Arawjo, I. (2024). Who validates the validators? Aligning LLM-assisted evaluation of LLM outputs with human preferences. *Proceedings of UIST '24.* arXiv:2404.12272
+- Zheng, L., et al. (2023). [Judging LLM-as-a-judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685). *Advances in Neural Information Processing Systems, 36* (Datasets and Benchmarks). arXiv:2306.05685
+- Shankar, S., Zamfirescu-Pereira, J. D., Hartmann, B., Parameswaran, A., & Arawjo, I. (2024). [Who validates the validators? Aligning LLM-assisted evaluation of LLM outputs with human preferences](https://arxiv.org/abs/2404.12272). *Proceedings of UIST '24.* arXiv:2404.12272
 
 ---
 
@@ -761,8 +756,8 @@ Reading these together using the evidence tiers: they point in the same directio
 |---|---|---|---|
 | **Start here** | Bastani et al., ["Generative AI without guardrails can harm learning,](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122)" *PNAS* (2025) — abstract and Figure 1 | Peer-reviewed · 10 min | Controlled evidence with a tutor-design comparison |
 | Optional | Lee et al., CHI '25 — abstract and findings | Peer-reviewed conference paper · 10 min | Knowledge workers' own account of critical thinking with AI |
-| Optional | Budzyń et al., *The Lancet Gastroenterology & Hepatology* (2025) — abstract | Peer-reviewed · 5 min | A clinical warning signal and its limits |
-| Advanced | Risko & Gilbert, "Cognitive Offloading," *Trends in Cognitive Sciences* (2016) | Peer-reviewed review · 20 min | The theoretical framework for deciding what to offload |
+| Optional | Budzyń et al., [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study](https://www.thelancet.com/journals/langas/article/PIIS2468-12532500133-5/abstract) *The Lancet Gastroenterology & Hepatology* (2025) — abstract | Peer-reviewed · 5 min | A clinical warning signal and its limits |
+| Advanced | Risko & Gilbert, ["Cognitive Offloading,"](https://discovery.ucl.ac.uk/id/eprint/1508770/) *Trends in Cognitive Sciences* (2016) | Peer-reviewed review · 20 min | The theoretical framework for deciding what to offload |
 
 #### Quiz 3.5 (8 minutes; 80% to pass; retakes allowed)
 
@@ -858,12 +853,13 @@ Reading these together using the evidence tiers: they point in the same directio
 
 #### Highly cited publications mentioned in this lesson
 
-- Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences, 20*(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
+- Risko, E. F., & Gilbert, S. J. (2016). [Cognitive offloading](https://discovery.ucl.ac.uk/id/eprint/1508770/). *Trends in Cognitive Sciences, 20*(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
 - Bastani, H., et al. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics.](https://www.pnas.org/doi/abs/10.1073/pnas.2422633122) *Proceedings of the National Academy of Sciences.*
-- Budzyń, K., et al. (2025). [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: A multicentre, observational study](https://www.thelancet.com/journals/langas/article/PIIS2468-12532500133-5/abstract). *The Lancet Gastroenterology & Hepatology.*
-- Lee, H.-P., et al. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. *Proceedings of CHI '25.* https://doi.org/10.1145/3706598.3713778
-- Dell'Acqua, F., et al. (2026). Navigating the jagged technological frontier. *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
+- Budzyń, K., et al. (2025). [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: A multicentre, observational study](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5070304). *The Lancet Gastroenterology & Hepatology.*
+- Lee, H.-P., et al. (2025). [The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers](https://dl.acm.org/doi/full/10.1145/3706598.3713778). *Proceedings of CHI '25.* https://doi.org/10.1145/3706598.3713778
+- Dell'Acqua, F., et al. (2026). [Navigating the jagged technological frontier](https://pubsonline.informs.org/doi/full/10.1287/orsc.2025.21838). *Organization Science.* https://doi.org/10.1287/orsc.2025.21838
 
 ---
 
-Created: 11/04/2026 (C. Lizárraga) 
+Created: 11/04/2026 (C. Lizárraga) <br>
+Updated: 12/16/2026 (C. Lizárraga)
