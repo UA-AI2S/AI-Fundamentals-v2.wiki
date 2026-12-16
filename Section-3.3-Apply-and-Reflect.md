@@ -191,8 +191,8 @@ Pick **one** path. None is required.
 2. [Willison, "The lethal trifecta for AI agents"](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (7 min), then check one tool you use against the three legs
 
 **Research path (for those who read papers)**
-1. The abstract and bias analysis in Zheng et al. (2023) (8 min)
-2. The abstract and discussion in Budzyń et al. (2025), noting the study design (7 min)
+1. The abstract and bias analysis in [Zheng et al. (2023)](https://arxiv.org/abs/2306.05685) (8 min)
+2. The abstract and discussion in [Budzyń et al. (2025)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5070304), noting the study design (7 min)
 
 **If you have only 15 minutes before a deadline:** reread the *Key takeaways* above, the Part B checklist for the chapter you found hardest, and the SEATS table in the Course Guide.
 
